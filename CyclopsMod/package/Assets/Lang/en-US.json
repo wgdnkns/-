@@ -1,0 +1,7 @@
+{
+  "CyclopsRelicBlock:0": {
+    "DisplayName": "Hero Relic: Cyclops Visor",
+    "Description": "Cyclops' hero relic. Press X (or tap the Hero button at the top on mobile) to open the hero panel, then click the equipment slot to equip it. Once equipped, hold Left Ctrl (or hold the Fire button at the top on mobile) to fire an optic blast from both eyes.",
+    "CRDescription:0": "Craft the hero relic of Cyclops"
+  }
+}

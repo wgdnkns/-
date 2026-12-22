@@ -1,0 +1,10 @@
+{
+  "Name": "英雄集结",
+  "Version": "1.0.0",
+  "ApiVersion": "1.9.5.1",
+  "ScVersion": "2.4.0.0",
+  "Description": "集结超级英雄的力量！收集英雄信物并在独立英雄面板中装备（按 X 键或手机顶部“英雄”按钮打开，创造/生存模式均可使用）。",
+  "Author": "TraeCode",
+  "PackageName": "CyclopsVisor",
+  "LoadOrder": 0
+}
