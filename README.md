@@ -1,6 +1,6 @@
 首款英雄信物：镭射眼·红宝石护目镜。
 
-![Uploading scaled_schubapp_1797852807152293.png…]()
+![截图](https://github.com/wgdnkns/-/blob/main/scaled_schubapp_1797852807152293.png)
 
 
 【使用方法】
